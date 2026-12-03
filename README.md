@@ -1,0 +1,1 @@
+# Talpiname repo per terminalą
